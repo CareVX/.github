@@ -2,7 +2,7 @@
 
 CareVX handles sensitive workforce credential data. Please report suspected vulnerabilities **privately**:
 
-- Use GitHub private vulnerability reporting on the affected repository (**Security → Report a vulnerability**).
+- Contact a CareVX organization owner directly through a private channel. A dedicated security contact address will be published here.
 - Do not open a public issue, pull request or discussion about the vulnerability.
 - Do not include real customer documents, personal data or credentials in your report. Describe the issue and how to reproduce it with synthetic data.
 
